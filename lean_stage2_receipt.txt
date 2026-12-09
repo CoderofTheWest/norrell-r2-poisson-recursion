@@ -1,0 +1,667 @@
+NORRELL ROUND-2 (PNP-C006 + PNP-C007) — STAGE 2 TIER-1 LEAN 4 VERIFICATION RECEIPT
+Generated (UTC): 2026-12-09T15:49:36Z
+Workspace: /Users/chrishunt/Claude-COTW/projects/on-device-research-lab/missions/p-vs-np/audit_norrell_r2/lean_proofs
+Cost / Compute: $0 (pure local CPU, Apple Silicon arm64, zero GPU)
+Isolation: Writes strictly inside audit_norrell_r2/lean_proofs/ and audit_norrell_r2/lean_stage2_receipt.txt
+Read-only phase2_audit/stabrank git status: exit=0, output='?? lean_proofs/LeanProofs/NorrellProductFamily.lean'
+
+=== PER-MODULE FINAL COMPILE LINES ===
+- ⚠ [3302/3308] Built NorrellR2.Core (7.1s)  (build12.log)
+- ⚠ [3303/3308] Built NorrellR2.SeededRecursion (6.8s)  (build17.log)
+- ⚠ [3304/3308] Built NorrellR2.DFTBridge (16s)  (build26.log)
+- ⚠ [3306/3308] Built NorrellR2.Rung1Cert (30s)  (build28.log)  [unconditional pure-kernel rfl check of all 4 orbit blocks mod 1,450-bit 25-prime product]
+- ⚠ [3306/3308] Built NorrellR2.SingleStageConverse (30s)  (build34.log)
+- ✔ [3307/3308] Built NorrellR2 (3.4s)  (build34.log)
+
+=== FINAL `lake build` SUMMARY (build34.log, exit code 0) ===
+⚠ [3299/3308] Replayed NorrellR2.Core
+⚠ [3300/3308] Replayed NorrellR2.SeededRecursion
+⚠ [3301/3308] Replayed NorrellR2.DFTBridge
+⚠ [3302/3308] Replayed NorrellR2.Rung1Cert
+⚠ [3306/3308] Built NorrellR2.SingleStageConverse (30s)
+✔ [3307/3308] Built NorrellR2 (3.4s)
+Build completed successfully (3308 jobs).
+real 35.79
+user 66.60
+sys 6.15
+
+=== RAW `grep -rnE '\b(sorry|admit|axiom|native_decide)\b' NorrellR2.lean NorrellR2/` ===
+NorrellR2/Core.lean:4:Tier 1 (pure-kernel, zero `sorry`, zero `native_decide`) foundation for the unified
+NorrellR2/SingleStageConverse.lean:4:Tier 1 (pure-kernel, zero `sorry`, zero `axiom`, zero `native_decide`) formalization of
+NorrellR2/Rung1Cert.lean:4:Tier 1 (pure-kernel, zero `sorry`, zero `axiom`, zero `native_decide`) formalization of
+NorrellR2/Rung1Cert.lean:557:-- (zero `native_decide`, zero `Lean.ofReduceBool`).
+NorrellR2/Rung1Cert.lean:630:/-- **Headline pure-kernel numeric bound:** `γ_N^prod < 0.401531` (unconditional, zero `native_decide`). -/
+NorrellR2/DFTBridge.lean:4:Tier 1 (pure-kernel, zero `sorry`, zero `native_decide`) formalization of:
+NorrellR2/SeededRecursion.lean:4:Tier 1 (pure-kernel, zero `sorry`, zero `native_decide`) formalization of
+(All matches above are inside comments; 0 non-comment code hits.)
+
+=== LITERAL `#print axioms` FOR ALL 98 HEADLINE EXPORTED THEOREMS ===
+'NorrellR2.cliffordU_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.cliffordU_mulVec_norAStd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.cliffordU_mulVec_norBStd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.cliffordU_mulVec_norPStd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.cliffordU_mulVec_norrellStd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.norPStd_quad_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.norP_isStabP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.stabRankP_le_prodStabRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.dictVec_not_proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.dictVec_isProdStab3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.psi3_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.prodStabRank_psi3Vec_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.matrix_poisson_abstract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.matrix_poisson_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.macWilliams' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.seed_implied_hypotheses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.sRandNat_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.sRandNat_ge_two_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.D_sched_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.W_H_blockSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.exists_random_rows_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.prodStabRank_poisson_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.prodStabRank_triple_lt_of_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.prodStabRank_all_m_of_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.prodStabRank_all_m_rpow_of_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.gammaNorrellProd_le_of_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.gammaNorrell_le_gammaNorrellProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.exponent_lt_m21_of_pow7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.exponent_lt_rat_of_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.I2_of_scaled_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.CylSpec.cylMatrix_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.CylSpec.trace_cylTransfer_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.CylSpec.trace_cylTransfer_pow_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.CylSpec.cylTransfer_rot_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.OrbitDecomp.trace_blockMatrix_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.OrbitDecomp.trace_pow_eq_sum_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.trace_pow_eq_sum_blocks_zmod_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.cylTransfer_frob7_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.frob7_block_trace_mul2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.frob7_block_trace_mul4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.frob7_coset_traces_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.crt_unique_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.crt_unique_nat_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.scaledZNat_cyl_eq_of_crt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.scaledZNat_cyl_eq_of_ring_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.rung1Spec_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.rung1Primes_prod' depends on axioms: [propext]
+'NorrellR2.rung1W_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.rung1_hasShiftDFT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.rung1_block0_trace' depends on axioms: [propext]
+'NorrellR2.rung1_block1_trace' depends on axioms: [propext]
+'NorrellR2.rung1_block2_trace' depends on axioms: [propext]
+'NorrellR2.rung1_block3_trace' depends on axioms: [propext]
+'NorrellR2.rung1_scaledZ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.rung1_I2_ineq' depends on axioms: [propext]
+'NorrellR2.rung1_beats_m21_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.rung1_I2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.gammaNorrellProd_rung1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.gammaNorrellProd_rung1_lt_m21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.gammaNorrellProd_rung1_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.gammaNorrell_rung1_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.rung2Spec_simple' depends on axioms: [propext, Quot.sound]
+'NorrellR2.rung2_I2_ineq' depends on axioms: [propext]
+'NorrellR2.rung2_beats_m21_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.gammaNorrellProd_rung2_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.rung3Spec_simple' depends on axioms: [propext, Quot.sound]
+'NorrellR2.rung3_I2_ineq' depends on axioms: [propext]
+'NorrellR2.rung3_beats_m21_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.gammaNorrellProd_rung3_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.cH_mod_three_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.cH_mod_three_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.fHat_blockDiagMat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.exists_sharp_2core_ge_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.exists_sharp_olson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.h1_distinct_nonzero_cH_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.EisLoc.toComplex_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.factoredWeight_isAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.collectedCoeff_sum_eq_norAPowVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.R_single_ge_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.R_single_ge_LB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.R_single_factored_ge_LB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.LB_eq_norrellProdBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.LB_spot_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.rank_deficient_poisson_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.pi_localization_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.existsUnique_rhoStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.existsUnique_rhoSing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.rhoStar_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.gammaInf_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.rhoSing_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.gammaInf_lt_rhoSing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.LB_tail_chernoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.uniform_log3_LB_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.minExpLB_le_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.minExpLB_tendsto_gammaInf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.minExpLB_liminf_eq_gammaInf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.gammaMixed_ge_superadditive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NorrellR2.exists_mixed_saddle_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== MODELING & SCOPE NOTES (HONEST BOUNDARY DISCLOSURE) ===
+1. Verified unconditionally in the Lean 4.29.1 pure kernel (standard axioms subset of [propext, Classical.choice, Quot.sound]; zero sorry, zero admit, zero custom axiom, zero native_decide, zero Lean.ofReduceBool, zero Lean.trustCompiler):
+   - NorrellR2.Core: Single-qutrit Norrell frame (norA, norB, norP, IsProdStab3, stabRankP, prodStabRank, norrellProdBound) aligned with read-only phase2_audit/stabrank/lean_proofs/LeanProofs/NorrellProductFamily.lean; unitary local-Clifford equivalence -X_3^2 F_3 to computational frame; pairwise non-proportionality of projective dictionary D_m; triple atom Psi_3(c) = X + w^c Y; general matrix Poisson identity (P) over arbitrary H : Matrix (Fin h) (Fin (t+s)) (ZMod 3).
+   - NorrellR2.SeededRecursion (PNP-C006 Thm. 1(a)): W_H, Z_H, MacWilliams identity Z_H beta = 3^h * W_H beta, automatic seed-implied hypotheses from (I2) + beta_0 in (3, (3+sqrt 21)/2) (n_0 >= 1, d_0 >= 1, (I1), d_0 >= 4*n_0 + 1), strict monotonicity of schedule D_sched, block-diagonal factorization H_0^{oplus k}, averaging over B via Finset.exists_le_of_sum_le, strong induction chi_prod(|N>^{otimes 3t}) < C_exist * beta_0^t, all-m remainder lift, and Filter.limsup bound gammaNorrellProd <= log beta_0 / (3 * log 3).
+   - NorrellR2.DFTBridge: Eisenstein integers Eis = Z[w], scaledZNat, cylindrical incidence matrix A_{s,I,Sh,L}^{(r)} and simplicity theorem (s, r >= 3), transfer-matrix trace identity Tr(T^r) = den^{d_0} * Z_A(num/den), minimal-orbit shift-Fourier decomposition over any commutative ring with HasShiftDFT and specialized to prime fields ZMod p, s = 7 Frobenius monomial similarity on Sh = [0,1,2,4] collapsing cosets {1,2,4} and {3,5,6}, and nonnegative CRT uniqueness (multi-prime crt_unique_nat_primes / scaledZNat_cyl_eq_of_crt and single-modulus scaledZNat_cyl_eq_of_ring_mod).
+   - NorrellR2.Rung1Cert (PNP-C006 Thm. 2): Unconditional pure-kernel verification of Rung 1 (s=4, I=[(0,2),(1,3)], Sh=[0,1,2], L=2, r=8, n_0=32, d_0=176, beta_0=154/41): 41^176 * Z_A(154/41) = rung1V (403 digits, SHA-256 9b9a201203f5640e) verified via single-modulus CRT packing of the exact 25 Stage-1 58-bit primes into the 1,450-bit product rung1Mod = rung1Primes.prod > 3^32 * 195^176 across all 4 orbit blocks [24, 18, 21, 18] strictly by pure-kernel rfl (30s module compile); 3^176 * 41^176 * rung1V < 154^352; 154^7 < 10552 * 41^7; gammaNorrellProd <= log(154/41)/(3*log 3) < log(10552)/(21*log 3); and gammaNorrell <= gammaNorrellProd < 401531 / 1000000.
+   - NorrellR2.Rung1Cert (Rungs 2 and 3, CONDITIONAL): Simplicity, beats-m21 integer inequality, and unconditional pure-kernel integer checks 3^540 * 61^540 * rung2V < 229^1080 (1,327-digit rung2V, SHA-256 6b1f87767de10f8f) and 3^875 * 89^875 * rung3V < 334^1750 (2,294-digit rung3V, SHA-256 47ba31191ba4c488) plus gammaNorrellProd < 401370 / 1000000 and gammaNorrellProd < 401266 / 1000000, parameterized strictly on the single trace equality hypothesis scaledZNat (rungKSpec.cylMatrix ...) num den = rungKV.
+   - NorrellR2.SingleStageConverse (PNP-C007 Prop. 3 Parts (a), (b), (c)(i)): Classical mod-3 congruence c_H(M) == (-1)^{|M|-1} (mod 3) for |M| >= 2 * rank(H_M) + 1 via pi-adic proof in Eis, direct-sum multiplicativity of fHat, Olson multiset sharpness (h >= 1), distinct-nonzero 2-core sharpness witnesses H2sharp (2x4) and H3sharp (3x6) lifted to all h >= 2 via 2a + 3b = h, h = 1 distinct-nonzero counterexample c_H = 1; DVR EisLoc (3 ndvd den.norm) with toZMod3 and injective toComplex, formal collected support R_single for general non-factored and factored K-adaptive R-affine weights, soundness reconstruction sum_d collectedCoeff d * dictVec d = norAPowVec (3*t+s), disjoint L_H and B(M, a) buckets giving R_single >= LB(t, s, h), LB t s 1 = norrellProdBound t s, Pullagurla + m=21 spot checks, rank-deficient H' collapse, sharpness witness muSharp = (-w/pi, 1/pi, 0) outside EisLoc; existence/uniqueness of rhoStar in (1/8, 1/2) and rhoSing in (1/4, 1/2), rational bracket 401823 / 1000000 < gammaInf = (1 + rhoStar) / 3, Case 1/Case 2 ceil-subadditivity with explicit finite-strip handling for t < 100 and s < 50, Chernoff matching upper bound at (m/3, m%3, ceil(rhoStar * t)), Tendsto and Filter.liminf minExpLB atTop = gammaInf, super-additive lower bound gammaMixed u >= (3 * gammaInf + u * rhoSing) / (3 + u), and existence + strictness of the mixed-regime Legendre saddle for all u > 0.
+2. Binomial lower bound substitution: SingleStageConverse.log3_choose_ge uses the elementary maximum-term inequality n * h3(k/n) - log(n+1)/log 3 <= log(C(n,k))/log 3 (valid for all 0 < k < n) in place of Robbins' 1/sqrt(2n) factor. Both yield O(log n / n) error and the same asymptotic limits; the uniform constant K_0 is non-tight accordingly.
+3. Explicitly OUTSIDE Tier 1 (not proved unconditionally in the Lean 4 kernel):
+   - Rung 2 (80 primes, 4,640-bit) and Rung 3 (137 primes, 7,946-bit) modular transfer-matrix trace equalities (verified externally via C/Python CRT in Stage 1: verify_crt_indep.c).
+   - PNP-C006 Theorem 1(b) (algebraic / Turing-machine deterministic decomposition complexity layer).
+   - PNP-C007 Proposition 3 Part (c)(ii) (2.74M pure-triple finite scan and 6.15M mixed-(t, s) finite sieve over exact m).
+4. Standalone module boundary: NorrellR2.Core reproduces the definitions of phase2_audit/stabrank/lean_proofs/LeanProofs/NorrellProductFamily.lean without importing or mutating phase2_audit/.
+
+=== EXHAUSTIVE AUDIT OUTPUT (ALL 395 EXPORTED THEOREMS, HASHES, WARNINGS) ===
+=== LEAN VERSION ===
+Lean (version 4.29.1, arm64-apple-darwin24.6.0, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+
+=== SOURCE LINE COUNTS & SHA-256 ===
+7dc000621e0046d1aada809e2b7177e64454645cf4c741e9daaf79c99ec2e7a2  (7dc000621e00)      1 lines       25 bytes  lean_proofs/lean-toolchain
+4998a9778f02159e1a49bfa23d91eec0415baa68bdb4f441acff613414e0804e  (4998a9778f02)     17 lines      289 bytes  lean_proofs/lakefile.toml
+0676ea1ce4fe6ac0ba6db6f81b576a4e42ae8d3f2f5f1586c82f5aeb2102eb14  (0676ea1ce4fe)     95 lines     3134 bytes  lean_proofs/lake-manifest.json
+acddeb62d19e0e527f91f0f48145ce3ffcdd842706030625c65f2970e62fdbaa  (acddeb62d19e)      5 lines      146 bytes  lean_proofs/NorrellR2.lean
+60e665176647b075f06fb682e4e1dad2f62191b06d858fb8d7b6c6eda05f6039  (60e665176647)   1236 lines    59217 bytes  lean_proofs/NorrellR2/Core.lean
+bac86ea9c863d2ff5219ebf21c2574dfa288ee433091a3d8c7826eb8d1455a91  (bac86ea9c863)   1366 lines    70954 bytes  lean_proofs/NorrellR2/DFTBridge.lean
+ab7d287c78aea5a6377abca00e0c26238919d65420ae883a8faa700a7f23a8e4  (ab7d287c78ae)    722 lines    43207 bytes  lean_proofs/NorrellR2/Rung1Cert.lean
+42802c1548e2e50180d6daf918f9d485fcf5434bcb49a30f7ce57d30813ce822  (42802c1548e2)   1151 lines    62158 bytes  lean_proofs/NorrellR2/SeededRecursion.lean
+7c5bbc81d1d36fd5c62ad7832563e2c73f7ec111edcfca76153879cdcf3da002  (7c5bbc81d1d3)   2668 lines   154861 bytes  lean_proofs/NorrellR2/SingleStageConverse.lean
+
+=== PRE-FLIGHT INPUT SHA-256 RE-CHECK ===
+[OK] 7e7f44581585574310a182c0a6a9dec0402bcc7f2f3ee6172cf2dc546b41d0ac (expected 7e7f44581585)  /Users/chrishunt/Claude-COTW/projects/on-device-research-lab/missions/p-vs-np/audit_norrell_r2/STAGE1-PRIORITY-AND-PROOF-AUDIT.md
+[OK] 013e3a24d3a10b908dacf3fbb15a7cd796ff08b2b4ceeba3df0a981b181863c8 (expected 013e3a24d3a1)  /Users/chrishunt/Claude-COTW/projects/on-device-research-lab/missions/p-vs-np/audit_norrell_r2/UNIFIED-SPEC.md
+[OK] 50b440ca8e2827f8192d995164c27a66b0d286531fbaafb073b05869985f9581 (expected 50b440ca8e28)  /Users/chrishunt/Claude-COTW/projects/on-device-research-lab/missions/p-vs-np/audit_norrell_r2/verify_crt_indep.c
+[OK] 473855372cd440a74a08f45ebecd36ee84a3d764970fc961acd78df627b628f3 (expected 473855372cd4)  /Users/chrishunt/Claude-COTW/projects/on-device-research-lab/missions/p-vs-np/audit_norrell_r2/verify_stage1_math.py
+[OK] 9847007bd1a84a69c2a50d7113a4e5ba9000d38997227c708472d7dede345987 (expected 9847007bd1a8)  /Users/chrishunt/Claude-COTW/projects/on-device-research-lab/missions/p-vs-np/phase2_audit/stabrank/lean_proofs/LeanProofs/NorrellProductFamily.lean
+
+=== GREP AUDIT (sorry|admit|axiom|native_decide) ===
+Non-comment code hits: 0
+Comment-only hits: 7
+  comment: Core.lean:4: Tier 1 (pure-kernel, zero `sorry`, zero `native_decide`) foundation for the unified
+  comment: DFTBridge.lean:4: Tier 1 (pure-kernel, zero `sorry`, zero `native_decide`) formalization of:
+  comment: Rung1Cert.lean:4: Tier 1 (pure-kernel, zero `sorry`, zero `axiom`, zero `native_decide`) formalization of
+  comment: Rung1Cert.lean:557: -- (zero `native_decide`, zero `Lean.ofReduceBool`).
+  comment: Rung1Cert.lean:630: /-- **Headline pure-kernel numeric bound:** `γ_N^prod < 0.401531` (unconditional, zero `native_decide`). -/
+  comment: SeededRecursion.lean:4: Tier 1 (pure-kernel, zero `sorry`, zero `native_decide`) formalization of
+  comment: SingleStageConverse.lean:4: Tier 1 (pure-kernel, zero `sorry`, zero `axiom`, zero `native_decide`) formalization of
+
+=== EXTRACTED RUNG V LITERALS FROM Rung1Cert.lean ===
+[OK] rung1V: 403 digits (expected 403), sha256=9b9a201203f5640e884a2afd5b5152a40fcfdd2549b0575f9237358d849fec6b (expected 9b9a201203f5640e)
+[OK] rung2V: 1327 digits (expected 1327), sha256=6b1f87767de10f8f8d45c2c3b3396d66f9a32b149bf5c7b70e2a3d8a0b5b2bb3 (expected 6b1f87767de10f8f)
+[OK] rung3V: 2294 digits (expected 2294), sha256=47ba31191ba4c488c8d85e7069bcf4bf5bb7b1200c818fcce462ef6550a870fa (expected 47ba31191ba4c488)
+
+=== FULL #print axioms FOR EVERY EXPORTED THEOREM/LEMMA ===
+-- Module NorrellR2.Core (115 exported theorems) --
+'NorrellR2.DictAtom.B.sizeOf_spec' depends on axioms: no axioms
+'NorrellR2.DictAtom.P.inj' depends on axioms: no axioms
+'NorrellR2.DictAtom.P.injEq' depends on axioms: [propext]
+'NorrellR2.DictAtom.P.sizeOf_spec' depends on axioms: no axioms
+'NorrellR2.F3Mat.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.F3Mat_unitary' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.IsProdStab3.append' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.IsProdStab3.comp_equiv' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.IsProdStab3.decompCards_nonempty' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.IsProdStab3.toIsStabP' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.IsStabP.congr_simp' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.X3Mat.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.X3Mat_unitary' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.affinePtP.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.card_dictAtom' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.char_orthog_zmod3' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.cliffordU.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.cliffordU_apply' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.cliffordU_dict1Std' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.cliffordU_mulVec_norAStd' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.cliffordU_mulVec_norBStd' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.cliffordU_mulVec_norPStd' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.cliffordU_mulVec_norrellStd' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.cliffordU_unitary' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.dict1.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.dict1.eq_2' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.dict1Std.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.dict1Std.eq_2' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.dict1Std_not_proportional' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.dict1_ne_zero' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.dict1_not_proportional' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.dictVec.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.dictVec_isProdStab3' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.dictVec_not_proportional' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.digitsP.congr_simp' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.inBinKer.eq_1' depends on axioms: [Quot.sound, propext]
+'NorrellR2.inBinKer_empty' depends on axioms: [Quot.sound, propext]
+'NorrellR2.inBinKer_iff_mulVec' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.indVec.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.matrix_phase_avg' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.matrix_poisson_abstract' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.matrix_poisson_tensor' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norA.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norAPowVec.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norAStd.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norAStd.eq_2' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norAStd.eq_3' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norA_eq_norP_zero_sub_norB' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norB.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norBStd.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norBStd.eq_2' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norBStd.eq_3' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norB_isStabP' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norP.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norPStd.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norPStd_quad_phase' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norP_isStabP' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norP_sum_eq_three_norA' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norP_weighted_sum_eq_three_norB' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norScalar.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norScalar_ne_zero' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norX.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norZ.eq_1' depends on axioms: [propext]
+'NorrellR2.norZ.eq_2' depends on axioms: [propext]
+'NorrellR2.norZ.eq_3' depends on axioms: [propext]
+'NorrellR2.norrellAmp1.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norrellVec.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norrellVec_eq_smul_norAPowVec' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.omega3.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.omega3_ne_one' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.omega3_ne_zero' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.omega3_pow_eq_of_mod' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.omega3_pow_mod' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.omega3_pow_three' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.omega3_pow_zmod_add' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.omega3_pow_zmod_inj' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.omega3_pow_zmod_mul' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.omega3_pow_zmod_ne_one' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.omega3_pow_zmod_sum' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.omega3_sq_add_omega3_add_one' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.one_sub_omega3_ne_zero' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.one_sub_omega3_sq_ne_zero' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.prodStabRank.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.prodStabRank_add_le' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.prodStabRank_append_le' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.prodStabRank_append_stab_le' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.prodStabRank_comp_equiv_le' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.prodStabRank_norrellVec' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.prodStabRank_psi3Vec_le' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.prodStabRank_smul_eq' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.prodStabRank_smul_le' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.prodStabRank_sum_le' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.prodStabRank_zero_qutrit' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.prodVecAppend.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.prod_coordEquiv' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.psi3.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.psi3Vec.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.psi3_eq' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.quadPhaseP.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.stabPeriod.eq_1' depends on axioms: no axioms
+'NorrellR2.stabPeriod.eq_2' depends on axioms: no axioms
+'NorrellR2.stabPeriod_three' depends on axioms: no axioms
+'NorrellR2.stabRank.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.stabRankP_le_prodStabRank' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.stabRank_le_of_decomp' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.stabRank_le_of_family' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.stabVecP.congr_simp' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.stabVecP.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.star_omega3' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.sum_omega3_zmod_vec' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.sum_zmod3' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.third_sum_omega3_zmod' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.zeta.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.zeta_three' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.zmod3_cases' depends on axioms: [Classical.choice, Quot.sound, propext]
+-- Module NorrellR2.DFTBridge (112 exported theorems) --
+'NorrellR2.CylSpec.cylDiag.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.CylSpec.cylMatrix.congr_simp' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.CylSpec.cylMatrix.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.CylSpec.cylMatrix_simple' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.CylSpec.cylTransfer.congr_simp' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.CylSpec.cylTransfer.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.CylSpec.cylTransfer_rot_invariant' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.CylSpec.edgeSupport.congr_simp' depends on axioms: [Quot.sound, propext]
+'NorrellR2.CylSpec.edgeSupport.eq_1' depends on axioms: [Quot.sound, propext]
+'NorrellR2.CylSpec.edgeSupport.eq_2' depends on axioms: [Quot.sound, propext]
+'NorrellR2.CylSpec.incEntry.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.CylSpec.map_cylTransfer' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.CylSpec.matrix_pow_succ_apply' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.CylSpec.mk.inj' depends on axioms: no axioms
+'NorrellR2.CylSpec.mk.injEq' depends on axioms: [propext]
+'NorrellR2.CylSpec.mk.sizeOf_spec' depends on axioms: no axioms
+'NorrellR2.CylSpec.nextLayer.congr_simp' depends on axioms: no axioms
+'NorrellR2.CylSpec.nextLayer.eq_1' depends on axioms: no axioms
+'NorrellR2.CylSpec.shiftVert.congr_simp' depends on axioms: no axioms
+'NorrellR2.CylSpec.shiftVert.eq_1' depends on axioms: no axioms
+'NorrellR2.CylSpec.trace_cylTransfer_pow' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.CylSpec.trace_cylTransfer_pow_ring' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.CylSpec.trace_matrix_pow' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.Eis.add_a' depends on axioms: no axioms
+'NorrellR2.Eis.add_b' depends on axioms: no axioms
+'NorrellR2.Eis.dvd_pi_iff_toZMod3_eq_zero' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.Eis.evalHom.congr_simp' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.Eis.evalHom.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.Eis.evalHom_omega' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.Eis.ext' depends on axioms: no axioms
+'NorrellR2.Eis.ext_iff' depends on axioms: no axioms
+'NorrellR2.Eis.intCast_a' depends on axioms: no axioms
+'NorrellR2.Eis.intCast_b' depends on axioms: no axioms
+'NorrellR2.Eis.mk.inj' depends on axioms: no axioms
+'NorrellR2.Eis.mk.injEq' depends on axioms: [propext]
+'NorrellR2.Eis.mk.sizeOf_spec' depends on axioms: no axioms
+'NorrellR2.Eis.mul_a' depends on axioms: no axioms
+'NorrellR2.Eis.mul_b' depends on axioms: no axioms
+'NorrellR2.Eis.natCast_a' depends on axioms: no axioms
+'NorrellR2.Eis.natCast_b' depends on axioms: no axioms
+'NorrellR2.Eis.neg_a' depends on axioms: no axioms
+'NorrellR2.Eis.neg_b' depends on axioms: no axioms
+'NorrellR2.Eis.norm.eq_1' depends on axioms: [propext]
+'NorrellR2.Eis.norm_eq_zero_iff' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.Eis.norm_intCast' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.Eis.norm_mul' depends on axioms: [Quot.sound, propext]
+'NorrellR2.Eis.norm_nonneg' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.Eis.norm_pi' depends on axioms: [propext]
+'NorrellR2.Eis.omega.eq_1' depends on axioms: no axioms
+'NorrellR2.Eis.omega3_im_pos' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.Eis.omega_pow_three' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.Eis.omega_sq_add_omega_add_one' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.Eis.one_a' depends on axioms: no axioms
+'NorrellR2.Eis.one_b' depends on axioms: no axioms
+'NorrellR2.Eis.one_sub_omega_sq_eq' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.Eis.pi_eq' depends on axioms: no axioms
+'NorrellR2.Eis.sub_a' depends on axioms: no axioms
+'NorrellR2.Eis.sub_b' depends on axioms: no axioms
+'NorrellR2.Eis.three_eq_neg_omega_sq_mul_pi_sq' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.Eis.toComplex.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.Eis.toComplex_inj' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.Eis.toZMod3.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.Eis.toZMod3_eq_zero_iff_three_dvd_norm' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.Eis.toZMod3_pi' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.Eis.zero_a' depends on axioms: no axioms
+'NorrellR2.Eis.zero_b' depends on axioms: no axioms
+'NorrellR2.HasShiftDFT.hs' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.HasShiftDFT.mul_inv' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.HasShiftDFT.orthog' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.HasShiftDFT.pow_s' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.HasShiftDFT.s_mul_invs' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.HasShiftDFT.sum_sublattice' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.HasShiftDFT.zinv_orthog' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.HasShiftDFT.zinv_pow_s' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.HasShiftDFT.zinv_sum_sublattice' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.OrbitDecomp.blockMatrix.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.OrbitDecomp.equiv_apply' depends on axioms: [Quot.sound, propext]
+'NorrellR2.OrbitDecomp.iterate_mod' depends on axioms: [Quot.sound, propext]
+'NorrellR2.OrbitDecomp.mk.inj' depends on axioms: [Quot.sound, propext]
+'NorrellR2.OrbitDecomp.mk.injEq' depends on axioms: [Quot.sound, propext]
+'NorrellR2.OrbitDecomp.mk.sizeOf_spec' depends on axioms: [Quot.sound, propext]
+'NorrellR2.OrbitDecomp.per_dvd' depends on axioms: [Quot.sound, propext]
+'NorrellR2.OrbitDecomp.per_pos' depends on axioms: [Quot.sound, propext]
+'NorrellR2.OrbitDecomp.rep_periodic' depends on axioms: [Quot.sound, propext]
+'NorrellR2.OrbitDecomp.trace_blockMatrix_pow' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.OrbitDecomp.trace_pow_eq_sum_blocks' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.crt_unique_nat' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.crt_unique_nat_primes' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.cylTransfer_frob7_invariant' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.dvd_list_prod_of_pairwise_coprime' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.frob7Perm.eq_1' depends on axioms: [Quot.sound, propext]
+'NorrellR2.frob7Perm_conj_rot' depends on axioms: [Quot.sound, propext]
+'NorrellR2.frob7_block_trace_mul2' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.frob7_block_trace_mul4' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.frob7_coset_traces_eq' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.hasShiftDFT_of_prime' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.nat_eq_of_zmod_eq' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.pow_eq_of_mod_period' depends on axioms: [propext]
+'NorrellR2.rotState.congr_simp' depends on axioms: [Quot.sound, propext]
+'NorrellR2.rotState.eq_1' depends on axioms: [Quot.sound, propext]
+'NorrellR2.rotState_iterate' depends on axioms: [Quot.sound, propext]
+'NorrellR2.rotState_iterate_mod' depends on axioms: [Quot.sound, propext]
+'NorrellR2.rotState_pow_s' depends on axioms: [Quot.sound, propext]
+'NorrellR2.scaledZNat_cast_complex' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.scaledZNat_cast_real' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.scaledZNat_cyl_eq_of_crt' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.scaledZNat_cyl_eq_of_ring_mod' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.scaledZNat_le' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.shiftProj.congr_simp' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.shiftProj.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.sum_shiftProj' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.trace_pow_eq_sum_blocks_zmod_prime' depends on axioms: [Classical.choice, Quot.sound, propext]
+-- Module NorrellR2.Rung1Cert (63 exported theorems) --
+'NorrellR2.CylSpec.dPerLayer.eq_1' depends on axioms: no axioms
+'NorrellR2.MatRep.sq' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.MatRep.tracePow8' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.MatRep.traceSq' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.blockEntryNat.eq_1' depends on axioms: no axioms
+'NorrellR2.blockEntryNat.eq_2' depends on axioms: no axioms
+'NorrellR2.blockEntryNat.eq_def' depends on axioms: no axioms
+'NorrellR2.buildBlockList.eq_1' depends on axioms: [propext]
+'NorrellR2.cylEntryNat.eq_1' depends on axioms: no axioms
+'NorrellR2.dotAcc.eq_1' depends on axioms: [propext]
+'NorrellR2.dotAcc.eq_2' depends on axioms: [propext]
+'NorrellR2.dotAcc.eq_def' depends on axioms: [propext]
+'NorrellR2.facNat.eq_1' depends on axioms: no axioms
+'NorrellR2.gammaNorrellProd_rung1_le' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.gammaNorrellProd_rung1_lt' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.gammaNorrellProd_rung1_lt_m21' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.gammaNorrellProd_rung2_lt' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.gammaNorrellProd_rung3_lt' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.gammaNorrell_rung1_lt' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.natOfState4.eq_1' depends on axioms: [propext]
+'NorrellR2.rotNat4.eq_1' depends on axioms: no axioms
+'NorrellR2.rung1Inv4.eq_1' depends on axioms: no axioms
+'NorrellR2.rung1Mod.eq_1' depends on axioms: no axioms
+'NorrellR2.rung1Orbits.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.rung1Primes.eq_1' depends on axioms: no axioms
+'NorrellR2.rung1Primes_prod' depends on axioms: [propext]
+'NorrellR2.rung1Spec.eq_1' depends on axioms: [propext]
+'NorrellR2.rung1Spec_rotInv' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.rung1Spec_simple' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.rung1V.eq_1' depends on axioms: no axioms
+'NorrellR2.rung1W.eq_1' depends on axioms: no axioms
+'NorrellR2.rung1W_rel' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.rung1Z.eq_1' depends on axioms: no axioms
+'NorrellR2.rung1ZInv.eq_1' depends on axioms: no axioms
+'NorrellR2.rung1_I2' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.rung1_I2_ineq' depends on axioms: [propext]
+'NorrellR2.rung1_beats_m21_nat' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.rung1_block0_trace' depends on axioms: [propext]
+'NorrellR2.rung1_block1_trace' depends on axioms: [propext]
+'NorrellR2.rung1_block2_trace' depends on axioms: [propext]
+'NorrellR2.rung1_block3_trace' depends on axioms: [propext]
+'NorrellR2.rung1_hasShiftDFT' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.rung1_lt_betaMF' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.rung1_scaledZ_eq' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.rung2Spec.eq_1' depends on axioms: [propext]
+'NorrellR2.rung2Spec_simple' depends on axioms: [Quot.sound, propext]
+'NorrellR2.rung2_I2_ineq' depends on axioms: [propext]
+'NorrellR2.rung2_beats_m21_nat' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.rung2_lt_betaMF' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.rung3Spec.eq_1' depends on axioms: [propext]
+'NorrellR2.rung3Spec_simple' depends on axioms: [Quot.sound, propext]
+'NorrellR2.rung3_I2_ineq' depends on axioms: [propext]
+'NorrellR2.rung3_beats_m21_nat' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.rung3_lt_betaMF' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.sqList.eq_1' depends on axioms: [propext]
+'NorrellR2.stateOfNat4.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.traceSqAux.eq_1' depends on axioms: [propext]
+'NorrellR2.traceSqAux.eq_2' depends on axioms: [propext]
+'NorrellR2.traceSqAux.eq_def' depends on axioms: [propext]
+'NorrellR2.transposeList.eq_1' depends on axioms: no axioms
+'NorrellR2.transposeList.eq_2' depends on axioms: no axioms
+'NorrellR2.transposeList.eq_def' depends on axioms: no axioms
+'NorrellR2.zpowNat.eq_1' depends on axioms: no axioms
+-- Module NorrellR2.SeededRecursion (43 exported theorems) --
+'NorrellR2.C_det_ge_twentyfour' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.C_exist_ge_twelve' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.D_sched.eq_1' depends on axioms: [propext]
+'NorrellR2.D_sched_strictMono' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.I2_of_scaled_eq' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.M0_ge_one' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.W_H_blockSeed' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.W_H_ge_pow' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.W_H_pos' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.W_H_sub_pow_eq' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.W_H_zero_rows' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.Z_H.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.Z_H_blockSeed' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.Z_H_eq_ofReal' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.Z_H_re_eq' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.betaMF_lt_four' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.betaMF_sq' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.blockSeed.congr_simp' depends on axioms: [Quot.sound, propext]
+'NorrellR2.blockSeed.eq_1' depends on axioms: [Quot.sound, propext]
+'NorrellR2.div_three_pow_four_lt_three' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.exists_random_rows_le' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.exponent_lt_m21_of_pow7' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.exponent_lt_rat_of_pow' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.gammaNorrellProd_le_of_seed' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.gammaNorrell_le_gammaNorrellProd' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.inBinKer_vstack' depends on axioms: [Quot.sound, propext]
+'NorrellR2.limsup_per_copy_le_of_triple_bound' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.macWilliams' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.norY.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.prodStabRank_all_m_of_seed' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.prodStabRank_all_m_rpow_of_seed' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.prodStabRank_norAPowVec_one' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.prodStabRank_norAPowVec_pow_two' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.prodStabRank_poisson_step' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.prodStabRank_triple_lt_of_seed' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.ratio_gt_one_of_lt_betaMF' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.sRandNat_ge_two_det' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.sRandNat_real_spec' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.sRandNat_spec' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.seed_implied_hypotheses' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.stabRankP.congr_simp' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.twelve_M0_le_C_exist' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.vstack.eq_1' depends on axioms: [Quot.sound, propext]
+-- Module NorrellR2.SingleStageConverse (62 exported theorems) --
+'NorrellR2.Eis.pi.eq_1' depends on axioms: no axioms
+'NorrellR2.EisLoc.toComplex_inj' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.EisLoc.toComplex_ofEis' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.EisLoc.toZMod3_ofEis' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.EisLocRaw.den_ndvd' depends on axioms: [propext]
+'NorrellR2.EisLocRaw.mk.inj' depends on axioms: [propext]
+'NorrellR2.EisLocRaw.mk.injEq' depends on axioms: [propext]
+'NorrellR2.EisLocRaw.mk.sizeOf_spec' depends on axioms: [propext]
+'NorrellR2.H1olson.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.LB_eq_norrellProdBound' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.LB_spot_checks' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.LB_tail_chernoff' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.R_single_factored_ge_LB' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.R_single_ge_LB' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.R_single_ge_sharp' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.blockDiagMat.eq_1' depends on axioms: [Quot.sound, propext]
+'NorrellR2.cH_mod_three_eq' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.cH_mod_three_ne_zero' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.collectedCoeff.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.collectedCoeff_sum_eq_norAPowVec' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.corrAtom.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.corrBucketSumLoc.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.existsUnique_rhoSing' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.existsUnique_rhoStar' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.exists_fullRank_same_ker' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.exists_mixed_saddle_strict' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.exists_sharp_2core_ge_two' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.exists_sharp_olson' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.fHat_blockDiagMat' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.fHat_eq_add_cH' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.factoredWeight_isAffine' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.gammaInf_gt' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.gammaInf_lt_rhoSing' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.gammaMixed_ge_superadditive' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.h1_distinct_nonzero_cH_eq_one' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.h3.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.instIsDomainEis' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.instNoZeroDivisorsEis' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.instNontrivialEis' depends on axioms: no axioms
+'NorrellR2.log_add_one_div_tendsto' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.minExpAt.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.minExpLB.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.minExpLB_le_witness' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.minExpLB_liminf_eq_gammaInf' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.minExpLB_tendsto_gammaInf' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.muSharp.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.muSharp.eq_2' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.muSharp.eq_3' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.pi_localization_sharp' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.poissonAtom.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.poissonCoeff.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.rank_deficient_poisson_collapse' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.rank_eq_height_iff_vecMul_inj' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.rank_submatrixCols_le' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.rhoSing_bounds' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.rhoSing_eq' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.rhoSing_mem' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.rhoStar_bounds' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.rhoStar_eq' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.rhoStar_mem' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.tripleWeight.eq_1' depends on axioms: [Classical.choice, Quot.sound, propext]
+'NorrellR2.uniform_log3_LB_ge' depends on axioms: [Classical.choice, Quot.sound, propext]
+TOTAL EXPORTED THEOREMS: 395
+DISALLOWED AXIOMS / FAILURES: 0
+
+EXIT CODE: 0
+
+=== BUILD34 WARNINGS CHECK ===
+Total warning lines in build34.log: 50 (sorry warnings: 0)
+  warning: NorrellR2/Core.lean:726:6: This simp argument is unused:
+  warning: NorrellR2/Core.lean:726:43: This simp argument is unused:
+  warning: NorrellR2/Core.lean:759:4: This simp argument is unused:
+  warning: NorrellR2/Core.lean:759:13: This simp argument is unused:
+  warning: NorrellR2/Core.lean:759:23: This simp argument is unused:
+  warning: NorrellR2/Core.lean:759:44: This simp argument is unused:
+  warning: NorrellR2/Core.lean:759:53: This simp argument is unused:
+  warning: NorrellR2/SeededRecursion.lean:177:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+  warning: NorrellR2/SeededRecursion.lean:185:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+  warning: NorrellR2/SeededRecursion.lean:197:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+  warning: NorrellR2/SeededRecursion.lean:253:5: unused variable `hd0`
+  warning: NorrellR2/SeededRecursion.lean:579:8: This simp argument is unused:
+  warning: NorrellR2/SeededRecursion.lean:691:23: try 'simp' instead of 'simpa'
+  warning: NorrellR2/SeededRecursion.lean:753:29: This simp argument is unused:
+  warning: NorrellR2/DFTBridge.lean:96:60: 'ring' tactic does nothing
+  warning: NorrellR2/DFTBridge.lean:96:60: this tactic is never executed
+  warning: NorrellR2/DFTBridge.lean:525:25: This simp argument is unused:
+  warning: NorrellR2/DFTBridge.lean:527:79: 'omega' tactic does nothing
+  warning: NorrellR2/DFTBridge.lean:527:79: this tactic is never executed
+  warning: NorrellR2/DFTBridge.lean:1041:27: unused variable `hrot_ord`
+  warning: NorrellR2/DFTBridge.lean:1346:22: unused variable `hw`
+  warning: NorrellR2/Rung1Cert.lean:599:2: exponent 352 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set 
+  warning: NorrellR2/Rung1Cert.lean:614:4: exponent 352 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set 
+  warning: NorrellR2/Rung1Cert.lean:633:67: exponent 1437 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to se
+  warning: NorrellR2/Rung1Cert.lean:655:2: exponent 540 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set 
+  warning: NorrellR2/Rung1Cert.lean:675:6: exponent 540 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set 
+  warning: NorrellR2/Rung1Cert.lean:695:2: exponent 875 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set 
+  warning: NorrellR2/Rung1Cert.lean:715:6: exponent 875 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set 
+  warning: NorrellR2/SingleStageConverse.lean:130:6: try 'simp' instead of 'simpa'
+  warning: NorrellR2/SingleStageConverse.lean:131:8: 'rw [← Matrix.toLin'_apply, LinearMap.toLin'_toMatrix']' tactic does nothing
+  warning: NorrellR2/SingleStageConverse.lean:131:64: 'rfl' tactic does nothing
+  warning: NorrellR2/SingleStageConverse.lean:131:8: this tactic is never executed
+  warning: NorrellR2/SingleStageConverse.lean:131:64: this tactic is never executed
+  warning: NorrellR2/SingleStageConverse.lean:925:15: This simp argument is unused:
+  warning: NorrellR2/SingleStageConverse.lean:1277:63: This simp argument is unused:
+  warning: NorrellR2/SingleStageConverse.lean:1544:39: This simp argument is unused:
+  warning: NorrellR2/SingleStageConverse.lean:1565:84: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+  warning: NorrellR2/SingleStageConverse.lean:1655:71: unused variable `a`
+  warning: NorrellR2/SingleStageConverse.lean:1782:104: exponent 924 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <
+  warning: NorrellR2/SingleStageConverse.lean:1849:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+  warning: NorrellR2/SingleStageConverse.lean:1854:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+  warning: NorrellR2/SingleStageConverse.lean:1867:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+  warning: NorrellR2/SingleStageConverse.lean:1872:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+  warning: NorrellR2/SingleStageConverse.lean:2120:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+  warning: NorrellR2/SingleStageConverse.lean:2209:13: This simp argument is unused:
+  warning: NorrellR2/SingleStageConverse.lean:2209:32: This simp argument is unused:
+  warning: NorrellR2/SingleStageConverse.lean:2209:42: This simp argument is unused:
+  warning: NorrellR2/SingleStageConverse.lean:2414:27: This simp argument is unused:
+  warning: NorrellR2/SingleStageConverse.lean:2566:63: `Set.left_mem_Ici` has been deprecated: Use `Set.self_mem_Ici` instead
+  warning: NorrellR2/SingleStageConverse.lean:2569:63: `Set.left_mem_Ici` has been deprecated: Use `Set.self_mem_Ici` instead
+
+=== TOP-LEVEL audit_norrell_r2/ CONTENTS ===
+  [file] STAGE1-PRIORITY-AND-PROOF-AUDIT.md
+  [file] UNIFIED-SPEC.md
+  [dir]  lean_proofs
+  [file] verify_crt_indep.c
+  [file] verify_stage1_math.py
+
+=== lean_proofs/ NON-.lake FILES ===
+  NorrellR2/Core.lean
+  NorrellR2/DFTBridge.lean
+  NorrellR2/Rung1Cert.lean
+  NorrellR2/SeededRecursion.lean
+  NorrellR2/SingleStageConverse.lean
+  NorrellR2.lean
+  lake-manifest.json
+  lakefile.toml
+  lean-toolchain
+

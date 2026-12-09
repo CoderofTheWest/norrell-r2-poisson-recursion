@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+type: software
+message: "If you use the Lean 4 formalization, verification scripts, or preprint from this archive, please cite the preferred preprint entry below."
+title: "Graph-Seeded Ternary-Code Poisson Recursion and a Single-Stage Optimality Floor for the Qutrit Norrell State — Lean 4 Proofs and Verification Suite"
+version: "1.0.0"
+date-released: "2026-12-09"
+authors:
+  - family-names: "Hunt"
+    given-names: "Chris"
+    affiliation: "Independent researcher"
+license:
+  - MIT
+  - CC-BY-4.0
+# doi: "10.5281/zenodo.XXXXXXX"  # Populate after Zenodo publication
+# repository-code: "https://github.com/CoderofTheWest/norrell-r2-poisson-recursion"  # Populate after repository publication
+keywords:
+  - quantum computing
+  - stabilizer rank
+  - product stabilizer rank
+  - qutrit
+  - Norrell state
+  - magic states
+  - Poisson summation
+  - MacWilliams identity
+  - transfer matrix
+  - Eisenstein integers
+  - Lean 4
+  - formal verification
+references:
+  - type: generic
+    title: "An explicit product stabilizer-rank family for the qutrit Norrell state giving gamma_N < 0.401549, formalized in Lean 4"
+    authors:
+      - family-names: "Hunt"
+        given-names: "Chris"
+        affiliation: "Independent researcher"
+    year: 2026
+    month: 12
+    version: "1.0.0"
+    doi: "10.5281/zenodo.24994447"
+    notes: "Preprint, not peer reviewed; concept DOI 10.5281/zenodo.24994446. Distinct Round-1 predecessor continued by this work."
+preferred-citation:
+  type: unpublished
+  title: "Graph-Seeded Ternary-Code Poisson Recursion and a Single-Stage Optimality Floor for the Qutrit Norrell State"
+  authors:
+    - family-names: "Hunt"
+      given-names: "Chris"
+      affiliation: "Independent researcher"
+  year: 2026
+  month: 12
+  # doi: "10.5281/zenodo.XXXXXXX"  # Populate after Zenodo publication
+  notes: "Preprint, not peer reviewed (30 pp.). Produced with AI assistance under a human-directed verification workflow. Dual-licensed: MIT (code and Lean 4 proofs) / CC-BY-4.0 (text, PDF, and figures)."

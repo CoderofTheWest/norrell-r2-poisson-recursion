@@ -1,0 +1,66 @@
+Dual Licensing Notice (matching Round 1, doi:10.5281/zenodo.24994447)
+====================================================================
+
+Copyright (c) 2026 Chris Hunt
+
+This release bundle is dual-scoped by artifact type:
+
+1. Source Code, Formal Proofs, and Scripts — MIT License
+   Applies to all Lean 4, Python, C, and build configuration files, including:
+   - lean_proofs/**
+   - verify_crt_indep.c
+   - verify_stage1_math.py
+   - paper/fuzz_and_sieve.py
+   - paper/sieve_mixed_helper.c
+   - paper/verify_prose_bridges.py
+   - make_figures.py
+
+2. Manuscript, Figures, Documentation, and Receipts — CC-BY-4.0
+   Applies to the preprint PDF, LaTeX source, bibliography, certificate tables,
+   figures, documentation, draft notes, audit reports, and verification logs:
+   - norrell_r2_poisson_recursion.pdf
+   - norrell_r2_poisson_recursion.tex
+   - references.bib
+   - cert_integers.tex
+   - fig_exponent_ladder.pdf
+   - fig_single_stage_dips.pdf
+   - README.md
+   - lean_stage2_receipt.txt
+   - paper/PROSE-BRIDGE-AUDIT.md
+   - paper/HOSTILE-REFEREE-REPORT.md
+   - paper/STAGE3B-HARDENING-REPORT.md
+
+   These creative/textual works are licensed under the Creative Commons
+   Attribution 4.0 International License (CC BY 4.0). You are free to share
+   (copy and redistribute in any medium or format) and adapt (remix, transform,
+   and build upon the material for any purpose, even commercially), provided
+   you give appropriate credit, provide a link to the license, and indicate if
+   changes were made. You may not apply legal terms or technological measures
+   that legally restrict others from doing anything the license permits.
+
+   Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+   Deed summary:    https://creativecommons.org/licenses/by/4.0/
+
+====================================================================
+MIT License (for Code, Formal Proofs, and Scripts listed in Section 1)
+====================================================================
+
+Copyright (c) 2026 Chris Hunt
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
