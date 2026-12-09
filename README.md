@@ -4,9 +4,13 @@
 - **Date:** 2026-12-09
 - **Version:** 1.0.0
 - **Status:** Preprint, not peer reviewed (30 pp., US letter)
+- **DOI:** `doi:10.5281/zenodo.25018720` (https://doi.org/10.5281/zenodo.25018720; concept DOI `10.5281/zenodo.25018719`)
+- **Repository:** https://github.com/CoderofTheWest/norrell-r2-poisson-recursion
 - **Predecessor (Round 1, distinct paper):** `doi:10.5281/zenodo.24994447` (concept DOI `10.5281/zenodo.24994446`, 2026-12-08; linked via `continues`)
 - **License:** MIT (Lean 4, Python, and C code) / CC-BY-4.0 (manuscript PDF, LaTeX text, figures, documentation, and verification receipts) — see [`LICENSE`](LICENSE), matching Round 1.
 - **AI-assistance disclosure:** Exploratory seed discovery, proof drafting, adversarial auditing, Lean 4.29.1 formalization, and LaTeX manuscript preparation were carried out with AI assistance under a human-directed verification workflow led by the author (see Section 6 of the preprint). All builds and verification runs executed locally on Apple Silicon CPU with zero GPU compute.
+
+> **Want the 60-second overview first?** Open the [**2-page visual summary brief (`docs/norrell_r2_poisson_recursion_brief.pdf`)**](docs/norrell_r2_poisson_recursion_brief.pdf). *(Added on `main` post-release alongside DOI metadata in `CITATION.cff` and this header; tag [`v1.0.0`](https://github.com/CoderofTheWest/norrell-r2-poisson-recursion/tree/v1.0.0) at `67cd881` remains the frozen archival mirror of [Zenodo `10.5281/zenodo.25018720`](https://doi.org/10.5281/zenodo.25018720).)*
 
 ---
 
@@ -84,6 +88,8 @@ norrell-r2-poisson-recursion-v1.0.0-code/
     HOSTILE-REFEREE-REPORT.md      Cold adversarial review & 15-item ledger (87dc5cf6f48e)
     STAGE3B-HARDENING-REPORT.md    Stage 3B verification summary (9b3b4fcc6a9f)
 ```
+
+*(On `main`, `docs/norrell_r2_poisson_recursion_brief.pdf` adds a 2-page reader-facing overview PDF not inside the frozen `v1.0.0` Zenodo tarballs.)*
 
 *(Note: `lean_stage2_receipt.txt` and `paper/STAGE3B-HARDENING-REPORT.md` are archived byte-for-byte unmodified so their pinned SHA-256 digests match the paper and verification chain; they therefore retain the original workspace path strings emitted at run time and contain no credentials or tokens.)*
 

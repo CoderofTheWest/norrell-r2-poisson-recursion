@@ -11,8 +11,8 @@ authors:
 license:
   - MIT
   - CC-BY-4.0
-# doi: "10.5281/zenodo.XXXXXXX"  # Populate after Zenodo publication
-# repository-code: "https://github.com/CoderofTheWest/norrell-r2-poisson-recursion"  # Populate after repository publication
+doi: "10.5281/zenodo.25018720"
+repository-code: "https://github.com/CoderofTheWest/norrell-r2-poisson-recursion"
 keywords:
   - quantum computing
   - stabilizer rank
@@ -47,5 +47,5 @@ preferred-citation:
       affiliation: "Independent researcher"
   year: 2026
   month: 12
-  # doi: "10.5281/zenodo.XXXXXXX"  # Populate after Zenodo publication
+  doi: "10.5281/zenodo.25018720"
   notes: "Preprint, not peer reviewed (30 pp.). Produced with AI assistance under a human-directed verification workflow. Dual-licensed: MIT (code and Lean 4 proofs) / CC-BY-4.0 (text, PDF, and figures)."
